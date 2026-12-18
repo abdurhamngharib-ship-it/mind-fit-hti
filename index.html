@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   MindFit &mdash; صحتك العقلية تبدأ من هنا
+  </title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+  <link href="assets/images/logo.png" rel="icon"/>
+  <meta content="MindFit - منصة متكاملة لدعم صحتك العقلية يومياً" name="description"/>
+  <link href="css/base.css" rel="stylesheet"/>
+  <link href="css/landing.css" rel="stylesheet"/>
+  <link href="css/auth.css" rel="stylesheet"/>
+  <link href="css/dashboard.css" rel="stylesheet"/>
+  <link href="css/games.css" rel="stylesheet"/>
+  <link href="css/responsive.css" rel="stylesheet"/>
+ </head>
+ <body data-page="home">
+  <!-- Site header (home page only) -->
+  <header id="siteHeader">
+   <div class="brand" onclick="show('home')">
+    <img alt="" src="assets/images/logo.png"/>
+    MindFit
+   </div>
+   <nav>
+    <a class="on" data-go="home" href="#" onclick="show('home');return false">
+     الرئيسية
+    </a>
+    <a href="#services">
+     الخدمات
+    </a>
+    <a href="#" onclick="show('games');return false">
+     التمارين
+    </a>
+    <a href="#">
+     عنّا
+    </a>
+   </nav>
+   <div class="acts">
+    <button class="btn dark sm" onclick="show('signup')">
+     سجل الآن
+    </button>
+    <button class="btn out sm" onclick="show('login')">
+     تسجيل الدخول
+    </button>
+   </div>
+  </header>
+  <main>
+   <!-- Home page -->
+   <section id="home">
+    <div class="hero">
+     <div class="hero-card">
+      <span class="tag">
+       تطبيق اللياقة العقلية
+      </span>
+      <h1>
+       صحتك العقلية
+       <br/>
+       تبدأ من هنا
+      </h1>
+      <p>
+       منصة متكاملة لدعم صحتك العقلية يومياً، ابدأ رحلتك لعقل أقوى وحياة أفضل.
+      </p>
+      <div class="row">
+       <button class="btn dark" onclick="show('signup')">
+        ابدأ رحلتك الآن &larr;
+       </button>
+       <button class="btn out" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+        شاهد كيف تعمل ▶
+       </button>
+      </div>
+      <div class="rate">
+       <span>
+        +12,000 مستخدم
+       </span>
+       <span class="stars">
+        &starf;&starf;&starf;&starf;&starf;
+       </span>
+       <b>
+        4.8/5
+       </b>
+      </div>
+     </div>
+     <div class="hero-art">
+      <img alt="" src="assets/images/hero.png"/>
+     </div>
+    </div>
+    <section class="blk" id="services">
+     <div class="head">
+      <h2>
+       خدماتنا مصممة لتقوية
+       <br/>
+       عقلك
+      </h2>
+      <p>
+       أدوات وخدمات شاملة تدعمك في كل خطوة نحو توازن عقلي أفضل
+      </p>
+     </div>
+     <div class="grid3">
+      <article class="svc">
+       <div class="ico">
+        <i class="fa-regular fa-circle">
+        </i>
+       </div>
+       <h3>
+        استشارة ذهنية
+       </h3>
+       <p>
+        جلسات فردية مع متخصصين في صحة الدماغ، مصممة لتناسب احتياجاتك.
+       </p>
+       <a href="#" onclick="show('signup');return false">
+        تعرف أكثر &larr;
+       </a>
+      </article>
+      <article class="svc">
+       <div class="ico">
+        <i class="fa-solid fa-brain">
+        </i>
+       </div>
+       <h3>
+        تمارين التركيز والذاكرة
+       </h3>
+       <p>
+        مجموعة تمارين عقلية موجهة لتقوية الذاكرة وتنشيط الذكاء وزيادة سرعة البديهة.
+       </p>
+       <a href="#" onclick="show('signup');return false">
+        تعرف أكثر &larr;
+       </a>
+      </article>
+      <article class="svc">
+       <div class="ico">
+        <i class="fa-solid fa-chart-line">
+        </i>
+       </div>
+       <h3>
+        تتبع الأداء الذهني
+       </h3>
+       <p>
+        سجل تطورك وتابع نتائجك الذهنية وتحصل على تقارير تساعدك على تحسين أداء عقلك بشكل أفضل.
+       </p>
+       <a href="#" onclick="show('signup');return false">
+        تعرف أكثر &larr;
+       </a>
+      </article>
+     </div>
+    </section>
+    <section class="blk reviews">
+     <div class="head">
+      <h2>
+       ماذا يقول مستخدمونا
+      </h2>
+      <p>
+       آلاف المستخدمين بدأوا رحلتهم نحو عقل أقوى وتركيز أعلى
+      </p>
+     </div>
+     <div class="grid3">
+      <article class="rev">
+       <span class="stars">
+        &starf;&starf;&starf;&starf;&starf;
+       </span>
+       <p>
+        &laquo;منذ بدأت استخدام MindFit أصبحت أكثر تركيزاً وزادت قدرات عقلي، والتمارين اليومية حسنت أدائي بشكل ملحوظ.&raquo;
+       </p>
+       <div class="who">
+        <span class="av">
+         س
+        </span>
+        <div>
+         سارة أحمد
+         <small>
+          طالبة جامعية
+         </small>
+        </div>
+       </div>
+      </article>
+      <article class="rev">
+       <span class="stars">
+        &starf;&starf;&starf;&starf;&starf;
+       </span>
+       <p>
+        &laquo;الاستشارات سهلة وسريعة والخصوصية ممتازة، فهمت طريقة عمل عقلي من الجلسة الأولى.&raquo;
+       </p>
+       <div class="who">
+        <span class="av">
+         م
+        </span>
+        <div>
+         محمد العتيبي
+         <small>
+          مهندس &middot; الرياض
+         </small>
+        </div>
+       </div>
+      </article>
+      <article class="rev">
+       <span class="stars">
+        &starf;&starf;&starf;&starf;&starf;
+       </span>
+       <p>
+        &laquo;التطبيق سهل وجميل وساعدني كثيراً، أرى تحسناً في أدائي الذهني كل يوم.&raquo;
+       </p>
+       <div class="who">
+        <span class="av">
+         ن
+        </span>
+        <div>
+         نورة سالم
+         <small>
+          طبيبة &middot; الدمام
+         </small>
+        </div>
+       </div>
+      </article>
+     </div>
+    </section>
+    <footer class="site-footer">
+      <div class="footer-grid">
+       <div class="footer-brand">
+        <div class="brand-row">
+         <span class="brand-icon">
+          <i class="fa-solid fa-brain">
+          </i>
+         </span>
+         <span class="brand-name">
+          MindFit
+         </span>
+        </div>
+        <p>
+         منصة MindFit هي رفيقك لدعم لياقتك الذهنية والعقلية بأدوات علمية وموثوقة وسهلة الاستخدام.
+        </p>
+        <div class="socials">
+         <a aria-label="Gmail" href="mailto:example@gmail.com" rel="noopener" target="_blank">
+          <i class="fa-solid fa-envelope">
+          </i>
+         </a>
+         <a aria-label="Instagram" href="#" rel="noopener" target="_blank">
+          <i class="fa-brands fa-instagram">
+          </i>
+         </a>
+         <a aria-label="Twitter" href="#" rel="noopener" target="_blank">
+          <i class="fa-brands fa-twitter">
+          </i>
+         </a>
+         <a aria-label="Facebook" href="#" rel="noopener" target="_blank">
+          <i class="fa-brands fa-facebook-f">
+          </i>
+         </a>
+        </div>
+       </div>
+       <div>
+        <h4>
+         روابط سريعة
+        </h4>
+        <ul class="footer-links">
+         <li>
+          <a href="#" onclick="show('home');return false">
+           الرئيسية
+          </a>
+         </li>
+         <li>
+          <a href="#" onclick="soon('المميزات');return false">
+           المميزات
+          </a>
+         </li>
+         <li>
+          <a href="#services">
+           الخدمات
+          </a>
+         </li>
+         <li>
+          <a href="#" onclick="soon('الأسعار');return false">
+           الأسعار
+          </a>
+         </li>
+         <li>
+          <a href="#" onclick="soon('المدونة');return false">
+           المدونة
+          </a>
+         </li>
+        </ul>
+       </div>
+       <div>
+        <h4>
+         الدعم
+        </h4>
+        <ul class="footer-links">
+         <li>
+          <a href="#" onclick="soon('مركز المساعدة');return false">
+           مركز المساعدة
+          </a>
+         </li>
+         <li>
+          <a href="#" onclick="soon('تواصل معنا');return false">
+           تواصل معنا
+          </a>
+         </li>
+         <li>
+          <a href="#" onclick="soon('سياسة الخصوصية');return false">
+           سياسة الخصوصية
+          </a>
+         </li>
+         <li>
+          <a href="#" onclick="soon('الشروط والأحكام');return false">
+           الشروط والأحكام
+          </a>
+         </li>
+        </ul>
+       </div>
+       <div>
+        <h4>
+         حمل التطبيق
+        </h4>
+        <a class="store" href="#" onclick="soon('التطبيق');return false">
+         <i class="fa-brands fa-apple">
+         </i>
+         <span>
+          <small>
+           حمل من
+          </small>
+          App Store
+         </span>
+        </a>
+        <a class="store" href="#" onclick="soon('التطبيق');return false">
+         <i class="fa-brands fa-google-play">
+         </i>
+         <span>
+          <small>
+           حمل من
+          </small>
+          Google Play
+         </span>
+        </a>
+       </div>
+      </div>
+      <div class="footer-bottom">
+       جميع الحقوق محفوظة &copy; MindFit 2024
+      </div>
+     </footer>
+   </section>
+   <!-- Sign-up page -->
+   <section class="hide" id="signup">
+    <div class="auth">
+     <form class="auth-form" onsubmit="submitForm(event,'signup')">
+      <div class="box">
+       <div class="fb">
+        <img alt="" src="assets/images/logo.png"/>
+        MindFit
+       </div>
+       <h1>
+        إنشاء حساب
+       </h1>
+       <p class="sub">
+        أنشئ حساباً جديداً لبدء رحلتك مع MindFit
+       </p>
+       <div class="f">
+        <label>
+         الاسم الكامل
+        </label>
+        <input placeholder="أدخل اسمك بالكامل" required="" type="text" id="input_name"/>
+        <i class="fa-regular fa-user fi">
+        </i>
+       </div>
+       <div class="f">
+        <label>
+         البريد الإلكتروني
+        </label>
+        <input placeholder="example@mail.com" required="" type="email" id="input_email"/>
+        <i class="fa-regular fa-envelope fi">
+        </i>
+       </div>
+       <div class="two">
+        <div class="f">
+         <label>
+          كلمة المرور
+         </label>
+         <input placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" id="input_pwd" required="" type="password"/>
+         <i class="fa-solid fa-lock fi">
+         </i>
+        </div>
+        <div class="f">
+         <label>
+          تأكيد كلمة المرور
+         </label>
+         <input placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" id="input_insure_pwd" required="" type="password"/>
+         <i class="fa-regular fa-circle-question fi">
+         </i>
+        </div>
+       </div>
+       <div class="opts">
+        <label>
+         <input required="" type="checkbox"/>
+         أوافق على
+         <u>
+          الشروط والأحكام
+         </u>
+         و
+         <u>
+          سياسة الخصوصية
+         </u>
+        </label>
+       </div>
+       <button class="btn mint full">
+        إنشاء حساب
+       </button>
+       <div class="or">
+        أو التسجيل عبر
+       </div>
+       <div class="soc">
+        <button onclick="show('dashboard')" type="button">
+         جوجل
+         <i class="fa-brands fa-google" style="color:#e33">
+         </i>
+        </button>
+        <button onclick="show('dashboard')" type="button">
+         آبل
+         <i class="fa-brands fa-apple">
+         </i>
+        </button>
+       </div>
+       <p class="foot">
+        لديك حساب بالفعل؟
+        <a href="#" onclick="show('login');return false">
+         تسجيل الدخول
+        </a>
+       </p>
+      </div>
+     </form>
+     <div class="art">
+      <div class="art-top">
+       <img alt="" src="assets/images/brain-register.png"/>
+      </div>
+      <div class="art-bot">
+       <h2>
+        ابدأ رحلتك نحو صحة ذهنية أفضل
+       </h2>
+       <p>
+        نضم إلى مجتمعنا الملتزم بالتركيز الذهني، وابدأ في بناء عادات يومية تمنحك الصفاء.
+       </p>
+       <div class="pills">
+        <span class="pill">
+         أكثر من 50 ألف مستخدم
+        </span>
+        <span class="pill">
+         محتوى متجدد يومياً
+        </span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- Log-in page -->
+   <section class="hide" id="login">
+    <div class="auth">
+     <form class="auth-form" onsubmit="submitForm(event,'login')">
+      <div class="box">
+       <div class="fb">
+        <img alt="" src="assets/images/logo.png"/>
+        MindFit
+       </div>
+       <h1>
+        تسجيل الدخول
+       </h1>
+       <p class="sub">
+        مرحباً بعودتك! سجّل الدخول للمتابعة
+       </p>
+       <div class="f">
+        <label>
+         البريد الإلكتروني
+        </label>
+        <input placeholder="example@mail.com" required="" type="email" id="input_mail"/>
+        <i class="fa-regular fa-envelope fi">
+        </i>
+       </div>
+       <div class="f">
+        <label>
+         كلمة المرور
+        </label>
+        <input placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" id="input_log_pwd" required="" type="password"/>
+        <i class="fa-solid fa-lock fi">
+        </i>
+        <i class="fa-regular fa-eye fi eye" onclick="eye(this)">
+        </i>
+       </div>
+       <div class="opts">
+        <label>
+         <input type="checkbox"/>
+         تذكرني
+        </label>
+        <a href="#" onclick="toast('يرجى التواصل مع الدعم لاستعادة كلمة المرور');return false">
+         نسيت كلمة المرور؟
+        </a>
+       </div>
+       <button class="btn mint full">
+        تسجيل الدخول
+       </button>
+       <div class="or">
+        أو عبر
+       </div>
+       <div class="soc">
+        <button onclick="show('dashboard')" type="button">
+         جوجل
+         <i class="fa-brands fa-google" style="color:#e33">
+         </i>
+        </button>
+        <button onclick="show('dashboard')" type="button">
+         آبل
+         <i class="fa-brands fa-apple">
+         </i>
+        </button>
+       </div>
+       <p class="foot">
+        ليس لديك حساب؟
+        <a href="#" onclick="show('signup');return false">
+         إنشاء حساب الآن
+        </a>
+       </p>
+      </div>
+     </form>
+     <div class="art">
+      <div class="art-top">
+       <img alt="" src="assets/images/brain-login.png"/>
+      </div>
+      <div class="art-bot">
+       <h2>
+        عودة هادئة لذهنك
+       </h2>
+       <p>
+        استمتع بتجربة تأمل فريدة تساعدك على استعادة صفاء ذهنك وتركيزك.
+       </p>
+       <div class="pills">
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- Dashboard page -->
+   <section class="hide" id="dashboard">
+    <div class="app">
+     <aside class="side">
+      <div class="brand" onclick="show('home')">
+       <img alt="" src="assets/images/logo.png"/>
+       MindFit AI
+      </div>
+      <small class="t">
+       تدريب عقلي أذكى
+      </small>
+      <div class="ws">
+       <span class="av">
+        ن
+       </span>
+       <div>
+        مساحة نور
+        <small>
+         حساب شخصي
+        </small>
+       </div>
+      </div>
+      <button class="nv" onclick="show('games')">
+       <i class="fa-solid fa-gamepad">
+       </i>
+       التدريب الذهني
+      </button>
+      <button class="nv" onclick="soon('تقارير الأداء')">
+       <i class="fa-solid fa-chart-column">
+       </i>
+       تقارير الأداء
+      </button>
+      <button class="nv" onclick="soon('الملف الشخصي')">
+       <i class="fa-regular fa-user">
+       </i>
+       الملف الشخصي
+      </button>
+      <div class="grp">
+       المساعدة
+      </div>
+      <button class="nv" onclick="soon('الأمان والخصوصية')">
+       <i class="fa-solid fa-shield-halved">
+       </i>
+       الأمان والخصوصية
+      </button>
+      <button class="nv" onclick="logout()">
+  <i class="fa-solid fa-right-from-bracket"></i>
+  تسجيل الخروج
+</button>
+      <button class="nv" onclick="soon('كيف يعمل MindFit')">
+       <i class="fa-regular fa-circle-question">
+       </i>
+       كيف يعمل MindFit؟
+      </button>
+      <div class="promo v">
+       <b>
+        رحلة أفضل تبدأ اليوم
+       </b>
+       الترقية لتجربة تدريب أقوى وتقارير متقدمة.
+      </div>
+      <div class="usr">
+       <span class="av">
+        ن
+       </span>
+       <div>
+        نور عبدالحميد
+        <small>
+         المستوى المتوسط
+        </small>
+       </div>
+      </div>
+     </aside>
+     <div class="main">
+      <div class="dtop">
+       <div class="brand">
+        <img alt="" src="assets/images/logo.png"/>
+        MindFit
+       </div>
+       <b>
+        لوحة التحكم
+       </b>
+       <span class="ib">
+        <i class="fa-regular fa-bell">
+        </i>
+       </span>
+       <span class="ib">
+        <i class="fa-regular fa-moon">
+        </i>
+       </span>
+       <span class="av">
+        ن
+       </span>
+      </div>
+      <div class="dh">
+       <div>
+        <span class="d">
+         الثلاثاء، ٢٣ سبتمبر
+        </span>
+        <h1>
+         صباح الخير،
+         <span data-name="">
+          نور
+         </span>
+        </h1>
+        <p>
+         جاهزة لتمرين عقلي قصير يترك أثراً كبيراً؟
+        </p>
+       </div>
+       <button class="btn out" onclick="toast('جاري تصدير التقرير')">
+        <i class="fa-regular fa-file-lines">
+        </i>
+        تصدير التقرير
+       </button>
+      </div>
+      <div class="banner">
+       <div>
+        <span class="tag">
+         ✦ توصية
+        </span>
+        <h2>
+         حافظ على مستواك
+         <br/>
+         ٣ أيام متتالية!
+        </h2>
+        <p>
+         جلسة اليوم مصممة لتقوية الذاكرة وسرعة الاستجابة لديك في أقل من ١٠ دقائق.
+        </p>
+        <button class="btn mint" onclick="show('games')">
+         ابدأ جلسة اليوم &larr;
+        </button>
+       </div>
+       <div class="ringw">
+        <div class="ring">
+         ٧٢٪
+        </div>
+        مؤشر اللياقة العقلية
+       </div>
+      </div>
+      <div class="stats">
+       <div class="card stat">
+        <span class="si o">
+         <i class="fa-solid fa-fire">
+         </i>
+        </span>
+        <div>
+         <small>
+          متوسط الانتباه
+         </small>
+         <b>
+          ٣ أيام
+         </b>
+         <em>
+          خلال اليوم
+         </em>
+        </div>
+       </div>
+       <div class="card stat">
+        <span class="si p">
+         <i class="fa-solid fa-bullseye">
+         </i>
+        </span>
+        <div>
+         <small>
+          دقة الإجابات
+         </small>
+         <b>
+          ٨٦٪
+         </b>
+         <em>
+          هذا الأسبوع
+         </em>
+        </div>
+       </div>
+       <div class="card stat">
+        <span class="si g">
+         <i class="fa-regular fa-clock">
+         </i>
+        </span>
+        <div>
+         <small>
+          وقت التدريب
+         </small>
+         <b>
+          ٢٤ دقيقة
+         </b>
+         <em>
+          هذا الأسبوع
+         </em>
+        </div>
+       </div>
+       <div class="card stat">
+        <span class="si b">
+         <i class="fa-solid fa-trophy">
+         </i>
+        </span>
+        <div>
+         <small>
+          أفضل نتيجة
+         </small>
+         <b>
+          ٩٤
+         </b>
+         <em>
+          نقطة
+         </em>
+        </div>
+       </div>
+      </div>
+      <div class="dg">
+       <div class="card">
+        <div class="ch">
+         <div>
+          <h3>
+           تطور الأداء
+          </h3>
+          <span class="cap">
+           متوسط نقاطك خلال آخر ٧ أيام
+          </span>
+         </div>
+         <span class="sel">
+          آخر ٧ أيام ⌄
+         </span>
+        </div>
+        <svg class="chart" preserveAspectRatio="none" viewBox="0 0 600 160">
+         <defs>
+          <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1">
+           <stop offset="0" stop-color="#6fdab5" stop-opacity=".3">
+           </stop>
+           <stop offset="1" stop-color="#6fdab5" stop-opacity=".02">
+           </stop>
+          </linearGradient>
+         </defs>
+         <path d="M0 135C40 125 45 120 75 115S120 135 155 105S205 112 245 86S290 100 330 73S380 83 420 58S470 73 510 42S560 48 600 20V160H0Z" fill="url(#g1)">
+         </path>
+         <path d="M0 135C40 125 45 120 75 115S120 135 155 105S205 112 245 86S290 100 330 73S380 83 420 58S470 73 510 42S560 48 600 20" fill="none" stroke="#35c99b" stroke-linecap="round" stroke-width="3">
+         </path>
+        </svg>
+        <div class="days">
+         <span>
+          السبت
+         </span>
+         <span>
+          الأحد
+         </span>
+         <span>
+          الإثنين
+         </span>
+         <span>
+          الثلاثاء
+         </span>
+         <span>
+          الأربعاء
+         </span>
+         <span>
+          الخميس
+         </span>
+         <span>
+          الجمعة
+         </span>
+        </div>
+       </div>
+       <div class="card">
+        <div class="ch">
+         <h3>
+          خطة اليوم
+         </h3>
+         <span class="badge">
+          AI
+         </span>
+        </div>
+        <span class="cap">
+         مبنية على تحليلاتك الأخيرة
+        </span>
+        <div class="item">
+         <span class="ii">
+          <i class="fa-solid fa-brain">
+          </i>
+         </span>
+         <div>
+          تحدي الذاكرة السريعة
+          <small>
+           متوسط &middot; ٥ دقائق
+          </small>
+         </div>
+        </div>
+        <div class="cap">
+         الهدف اليومي: ٠ من ٣ تمارين
+        </div>
+        <div class="bar">
+         <i>
+         </i>
+        </div>
+        <button class="btn out full" onclick="show('games')" style="background:var(--mint2);border-color:var(--mint2)">
+         عرض خطة التدريب
+        </button>
+       </div>
+      </div>
+      <div class="card">
+       <div class="ch">
+        <div>
+         <h3>
+          آخر الأنشطة
+         </h3>
+         <span class="cap">
+          أحدث محاولاتك الأخيرة
+         </span>
+        </div>
+        <a class="cap" href="#" onclick="soon('الأنشطة');return false">
+         عرض الكل
+        </a>
+       </div>
+       <div class="item">
+        <span class="ii y">
+         <i class="fa-solid fa-brain">
+         </i>
+        </span>
+        <div>
+         اختبار الذاكرة البصرية
+         <small>
+          اليوم، منذ ٣ ساعات
+         </small>
+        </div>
+        <span class="pt">
+         +٨٨ نقطة
+        </span>
+       </div>
+       <div class="item">
+        <span class="ii">
+         <i class="fa-solid fa-bolt">
+         </i>
+        </span>
+        <div>
+         تمرين سرعة الاستجابة
+         <small>
+          أمس، منذ ٣ ساعات
+         </small>
+        </div>
+        <span class="pt">
+         +٧٦ نقطة
+        </span>
+       </div>
+       <div class="item">
+        <span class="ii">
+         <i class="fa-solid fa-spa">
+         </i>
+        </span>
+        <div>
+         جلسة التركيز العميق
+         <small>
+          أمس، منذ ٧ ساعات
+         </small>
+        </div>
+        <span class="pt">
+         +٨٢ نقطة
+        </span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- Games page -->
+   <section class="hide" id="games">
+    <div class="app">
+     <aside class="side">
+      <div class="brand" onclick="show('home')">
+       <img alt="" src="assets/images/logo.png"/>
+       MindFit AI
+      </div>
+      <button class="nv" onclick="show('dashboard')">
+       <i class="fa-solid fa-chart-pie"></i>
+       لوحة التحكم
+      </button>
+      <button class="nv on" onclick="show('games')">
+       <i class="fa-solid fa-brain"></i>
+       التدريب الذهني
+      </button>
+      <button class="nv" onclick="soon('تقارير الأداء')">
+       <i class="fa-solid fa-file-lines"></i>
+       تقارير الأداء
+      </button>
+      <button class="nv" onclick="soon('الملف الشخصي')">
+       <i class="fa-solid fa-user-gear"></i>
+       الملف الشخصي
+      </button>
+      <button class="nv" onclick="soon('التغذية البصرية')">
+       <i class="fa-solid fa-eye"></i>
+       التغذية البصرية
+      </button>
+      <div class="promo m">
+       <b>رحلة أفضل تبدأ اليوم</b>
+       استخدم ميزات الذكاء الاصطناعي الكاملة لتحسين قدراتك.
+       <br/>
+       <button class="btn dark sm" onclick="toast('الترقية قريباً')">ترقية الخطة</button>
+      </div>
+      <div class="usr">
+       <span class="av"><img alt="" src="assets/images/avatar.jpg" onerror="this.remove()"/>ن</span>
+       <div>
+        نور عبدالحميد
+        <small>مستوى متوسط</small>
+       </div>
+       <i class="fa-solid fa-chevron-left usr-arrow"></i>
+      </div>
+     </aside>
+     <div class="main">
+      <div class="dtop">
+       <div class="crumb">
+        <span>MindFit AI</span>
+        <i class="fa-solid fa-chevron-left"></i>
+        <b>التدريب الذهني</b>
+       </div>
+       <span class="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input placeholder="ابحث عن ألعاب..."/>
+       </span>
+       <span class="ib dot"><i class="fa-solid fa-bell"></i></span>
+       <span class="sep"></span>
+       <span class="uic"><i class="fa-solid fa-user-gear"></i></span>
+       <b class="pg">لوحة الألعاب</b>
+       <i class="fa-solid fa-chevron-down pgi"></i>
+      </div>
+      <div class="gh">
+       <div>
+        <div class="hub-row">
+         <span class="hub">مساحة الألعاب</span>
+         <em>&bull;</em>
+         GAME HUB
+        </div>
+        <h1>اختر لعبتك الذهنية</h1>
+        <p>قم بتنشيط مهاراتك الإدراكية من خلال تدريبات مخصصة للذاكرة والتركيز والمنطق وسرعة الاستجابة، مصممة خصيصاً لتناسب مستواك الحالي وتتطور معك.</p>
+       </div>
+       <div class="streak">
+        <span><i class="fa-solid fa-fire"></i></span>
+        <div>
+         حماس متواصل!
+         <b>3 أيام متتالية</b>
+        </div>
+       </div>
+      </div>
+      <div class="gg">
+       <div class="game">
+        <div class="th" style="background:#f1eefd"><svg viewBox="0 0 100 100"><g fill="#7b5ce0"><rect x="53" y="14" width="25" height="33" rx="5"/><rect x="22" y="54" width="25" height="32" rx="5"/></g><g fill="#fff"><rect x="22" y="15" width="25" height="32" rx="5"/><rect x="53" y="54" width="25" height="32" rx="5"/></g><path fill="#7b5ce0" d="M34.5 24l2.2 4.7 5 .6-3.700 3.500 1 5-4.500-2.500-4.500 2.500 1-5-3.700-3.500 5-.6z"/><path fill="#7b5ce0" d="M65.500 75.500c-4-3-6-5-6-7.500a3.500 3.500 0 016-2.200 3.500 3.500 0 016 2.200c0 2.500-2 4.500-6 7.500z"/></svg></div>
+        <div class="gbody">
+         <div class="lv"><span class="tg t-mem">الذاكرة</span><em>&bull;</em>مستوى متوسط</div>
+         <h3>مطابقة الأزواج</h3>
+         <p>اختبر ذاكرتك البصرية من خلال العثور على البطاقات المتطابقة في أقل عدد من الحركات.</p>
+         <div class="gf">
+          <button class="btn dark sm"onclick="show('memory-game'); startMemoryGame()" >ابدأ الآن</button>
+          <span><i class="fa-solid fa-clock"></i> 5 دقائق</span>
+         </div>
+        </div>
+       </div>
+       <div class="game">
+        <div class="th" style="background:#e1f3ea"><svg viewBox="0 0 100 100"><g fill="#1d6b4c"><circle cx="24" cy="24" r="9"/><circle cx="50" cy="24" r="9"/><circle cx="76" cy="24" r="9"/><circle cx="24" cy="50" r="9"/><circle cx="76" cy="50" r="9"/><circle cx="24" cy="76" r="9"/><circle cx="50" cy="76" r="9"/><circle cx="76" cy="76" r="9"/></g><rect x="42" y="42" width="16" height="16" rx="3" fill="#fff" stroke="#1d6b4c" stroke-width="1.500"/></svg></div>
+        <div class="gbody">
+         <div class="lv"><span class="tg t-foc">التركيز</span><em>&bull;</em>مستوى سهل</div>
+         <h3>اكتشف المختلف</h3>
+         <p>ابحث عن الشكل المختلف بين مجموعة من الأشكال المتشابهة لزيادة الانتباه للتفاصيل.</p>
+         <div class="gf">
+         
+        <button class="btn dark sm" onclick="show('find-different'); startDetectiveGame()">ابدأ الآن</button>
+          <span><i class="fa-solid fa-clock"></i> 3 دقائق</span>
+         </div>
+        </div>
+       </div>
+       <div class="game">
+        <div class="th" style="background:#e8f0fc"><span style="font-weight:900;font-size:26px;line-height:1.3;text-align:center;color:#1e5bd8;position:relative;z-index:1">أحمر<br/><span style="color:#e33">أزرق</span></span></div>
+        <div class="gbody">
+         <div class="lv"><span class="tg t-flex">المرونة</span><em>&bull;</em>مستوى متوسط</div>
+         <h3>تحدي الألوان</h3>
+         <p>اختر لون الكلمة المكتوبة بدلاً من قراءة الكلمة نفسها لزيادة مرونة الدماغ.</p>
+         <div class="gf">
+<button class="btn dark sm" onclick="show('color-challenge'); startColorChallenge()">ابدأ الآن</button>
+          <span><i class="fa-solid fa-clock"></i> 4 دقائق</span>
+         </div>
+        </div>
+       </div>
+       <div class="game">
+        <div class="th" style="background:#fdf0e2"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="27" fill="none" stroke="#f6c08a" stroke-width="1.500" stroke-dasharray="3 3"/><circle cx="22" cy="26" r="6" fill="#f9d2a6"/><circle cx="78" cy="78" r="7" fill="#f9d2a6"/><circle cx="50" cy="50" r="15" fill="#f08a24"/><path fill="#fff" d="M45 42v16l4-3.800 3 6.800 3-1.300-3-6.700 5.500-.3z"/></svg></div>
+        <div class="gbody">
+         <div class="lv"><span class="tg t-att">الانتباه</span><em>&bull;</em>مستوى سهل</div>
+         <h3>انقر بسرعة</h3>
+         <p>تفاعل مع العناصر التي تظهر على الشاشة بأقصى سرعة ممكنة لتعزيز سرعة رد الفعل.</p>
+         <div class="gf">
+          <button class="btn dark sm" onclick="show('quick-click'); startQuickClick()">ابدأ الآن</button>
+          <span><i class="fa-solid fa-clock"></i> 2 دقيقة</span>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="card">
+       <div class="ch">
+        <div>
+         <h3>إحصائيات التقدم الأسبوعي</h3>
+         <span class="cap">مقارنة بين الذاكرة والتركيز</span>
+        </div>
+        <div class="leg">
+         <span><i class="fa-solid fa-circle" style="color:#6d4fd8"></i> الذاكرة</span>
+         <span><i class="fa-solid fa-circle" style="color:#0a5a3a"></i> التركيز</span>
+        </div>
+       </div>
+       <div class="plot" dir="ltr">
+        <div class="yax"><span style="top:20%">80</span><span style="top:40%">60</span><span style="top:60%">40</span><span style="top:80%">20</span><span style="top:100%">0</span></div>
+        <div class="pl">
+         <svg class="chart" preserveAspectRatio="none" viewBox="0 0 600 150">
+          <defs>
+           <linearGradient id="gm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6d4fd8" stop-opacity=".14"/><stop offset="1" stop-color="#6d4fd8" stop-opacity=".02"/></linearGradient>
+           <linearGradient id="gf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0a5a3a" stop-opacity=".10"/><stop offset="1" stop-color="#0a5a3a" stop-opacity=".02"/></linearGradient>
+          </defs>
+          <g class="grid" stroke="#e9f0ee" stroke-width="1" vector-effect="non-scaling-stroke"><line x1="0" x2="600" y1="30" y2="30"/><line x1="0" x2="600" y1="60" y2="60"/><line x1="0" x2="600" y1="90" y2="90"/><line x1="0" x2="600" y1="120" y2="120"/><line x1="0" x2="600" y1="150" y2="150"/></g>
+          <path d="M0 90C17 86 67 69 100 68C133 66 167 86 200 82C233 79 267 55 300 45C333 35 367 24 400 23C433 21 467 37 500 36C533 35 583 18 600 15L600 150L0 150Z" fill="url(#gm)"/>
+          <path d="M0 105C17 102 67 98 100 90C133 82 167 62 200 58C233 55 267 68 300 68C333 66 367 59 400 52C433 46 467 35 500 30C533 25 583 24 600 23L600 150L0 150Z" fill="url(#gf)"/>
+          <path d="M0 90C17 86 67 69 100 68C133 66 167 86 200 82C233 79 267 55 300 45C333 35 367 24 400 23C433 21 467 37 500 36C533 35 583 18 600 15" fill="none" stroke="#6d4fd8" stroke-width="2.500" vector-effect="non-scaling-stroke"/>
+          <path d="M0 105C17 102 67 98 100 90C133 82 167 62 200 58C233 55 267 68 300 68C333 66 367 59 400 52C433 46 467 35 500 30C533 25 583 24 600 23" fill="none" stroke="#0a5a3a" stroke-width="2.500" vector-effect="non-scaling-stroke"/>
+         </svg>
+         <div class="days"><span>السبت</span><span>الأحد</span><span>الإثنين</span><span>الثلاثاء</span><span>الأربعاء</span><span>الخميس</span><span>الجمعة</span></div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  <section class="hide" id="memory-game">
+  <div class="memory-container">
+    <button class="btn dark sm" onclick="show('games')">
+      العودة للألعاب
+    </button>
+
+    <h2>لعبة مطابقة الأزواج</h2>
+    <p>اختاري بطاقتين متطابقتين للفوز.</p>
+
+    <div id="memory-board"></div>
+
+    <p>عدد المحاولات: <span id="memory-moves">0</span></p>
+  </div>
+</section>
+<section class="hide" id="find-different">
+  <div class="memory-container">
+    <button class="btn dark sm" onclick="show('games')">
+      العودة للألعاب
+    </button>
+
+    <h2>لعبة اكتشف المختلف</h2>
+    <p>اختاري الشكل المختلف بين الأشكال المعروضة.</p>
+
+    <div id="different-board"></div>
+
+    <p>الجولة: <span id="different-round">1</span> / 10</p>
+    <p>النقاط: <span id="different-score">0</span></p>
+  </div>
+</section>
+
+<section class="hide" id="color-challenge">
+  <div class="memory-container">
+    <button class="btn dark sm" onclick="show('games')">
+      العودة للألعاب
+    </button>
+
+    <h2>تحدي الألوان</h2>
+    <p>اختاري لون الكتابة، مش معنى الكلمة!</p>
+
+    <div id="color-board"></div>
+
+    <p>الجولة: <span id="color-round">1</span> / 10</p>
+    <p>النقاط: <span id="color-score">0</span></p>
+  </div>
+</section>
+
+<section class="hide" id="quick-click">
+  <div class="memory-container">
+    <button class="btn dark sm" onclick="show('games')">
+      العودة للألعاب
+    </button>
+
+    <h2>لعبة انقر بسرعة</h2>
+    <p>اضغطي على الهدف بأسرع ما يمكن لجمع أكبر عدد من النقاط!</p>
+
+    <div id="quick-click-board"></div>
+
+    <p>الجولة: <span id="quick-round">1</span> / 10</p>
+    <p>النقاط: <span id="quick-score">0</span></p>
+  </div>
+</section>
+  </main>
+  <!-- Toast message -->
+  <div class="toast hide" id="toast" role="status">
+  </div>
+  <!-- Scripts -->
+  <script src="js/main.js">
+  </script>
+ </body>
+</html>

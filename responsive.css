@@ -1,0 +1,45 @@
+/* MindFit - Responsive rules for tablets and phones (keep this file last) */
+
+@media (max-width: 850px) {
+  .hero,
+  .auth,
+  .app,
+  .grid3,
+  .dg,
+  .gg,
+  .stats,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card {
+    border-radius: 0 0 30px 30px;
+    order: -1;
+  }
+
+  .side {
+    display: none;
+  }
+
+  #siteHeader nav {
+    display: none;
+  }
+
+  .auth-form {
+    order: -1;
+  }
+
+  .game {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .gh {
+    flex-direction: column;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
